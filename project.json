@@ -1,0 +1,25 @@
+{
+  "overview": "High-end creative portfolio for Jay Makwana — a graphic designer and AI-powered creator. Features a cinematic dark theme with gold and red neon accents, animated particle hero, glassmorphism portfolio gallery, services showcase, and contact form.",
+  "features": [
+    "Animated particle hero with canvas background",
+    "Masonry portfolio gallery with 7 design projects",
+    "Glassmorphism cards with hover 3D effects",
+    "Services section with 6 service categories",
+    "About section with skills tags",
+    "Contact form with phone and email",
+    "Dark cinematic theme with gold & red accents",
+    "Smooth scroll animations and parallax",
+    "Fully mobile responsive"
+  ],
+  "category": "portfolio",
+  "tags": [
+    "portfolio",
+    "graphic-design",
+    "creative",
+    "dark-theme",
+    "glassmorphism",
+    "animations",
+    "ai-creator"
+  ],
+  "last_updated": "2026-04-08T16:58:43.191Z"
+}
